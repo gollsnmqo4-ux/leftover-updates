@@ -11,4 +11,4 @@
 
 캐릭터 없이 방만 담긴 공유용 앱입니다. 내 캐릭터 그림을 넣어 꾸미고 사진을 찍을 수 있어요.
 
-- **설치:** `releases/LEFTOVER-ROOMS-Setup-0.19.0.exe`를 받아 실행하세요. 이후 업데이트는 앱이 `leftover-share/latest.json`을 보고 스스로 받습니다.
+- **설치:** `releases/LEFTOVER-ROOMS-Setup-0.19.1.exe`를 받아 실행하세요. 이후 업데이트는 앱이 `leftover-share/latest.json`을 보고 스스로 받습니다.
