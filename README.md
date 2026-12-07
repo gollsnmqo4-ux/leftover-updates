@@ -1,14 +1,31 @@
-# LEFTOVER PARTY — 업데이트 저장소
+# LEFTOVER ROOMS
 
-개인용 데스크톱 앱 **LEFTOVER PARTY**의 업데이트 파일을 두는 곳입니다.
+바탕화면 한쪽에 작은 방을 띄워 두는 픽셀아트 앱이에요. 수영장, 설원, 서재, 첨탑… 방마다 불빛이 흔들리고, 눈이 내리고, 소리가 나요. 내 캐릭터 그림을 넣어 방을 꾸미고 사진도 찍을 수 있어요.
 
-- **새로 설치 / 실행 파일 교체:** `releases/` 폴더의 zip을 받아 압축을 풀고 `LeftoverParty.exe`를 실행하세요.
-- **자동 업데이트:** v0.10.0부터는 실행 파일까지 앱이 스스로 받아 설치합니다. 앱이 `leftover/latest.json`을 읽어 새 버전을 확인합니다. 모든 업데이트는 서명돼 있어서, 서명이 맞지 않는 파일은 앱이 받지 않습니다.
+## 설치 (Windows 10 / 11)
 
-이 저장소의 파일은 손으로 고치지 마세요. 업데이트는 `scripts/publish.mjs` → `scripts/push-update.sh`로만 올립니다.
+1. **[LEFTOVER-ROOMS-Setup-0.19.1.exe 내려받기](https://github.com/gollsnmqo4-ux/leftover-updates/raw/main/releases/LEFTOVER-ROOMS-Setup-0.19.1.exe)** (약 9 MB)
+2. 받은 파일을 실행하세요.
+   - "Windows의 PC 보호" 파란 창이 뜨면 **추가 정보 → 실행**을 누르세요. 개인이 만든 앱이라 마이크로소프트 인증서가 없어서 뜨는 안내예요.
+3. 설치가 끝나면 바로 실행돼요. 처음 켜면 최신 버전을 스스로 받아서 잠시 뒤 새 화면으로 바뀌어요.
 
-## LEFTOVER ROOMS (배포용)
+## 업데이트
 
-캐릭터 없이 방만 담긴 공유용 앱입니다. 내 캐릭터 그림을 넣어 꾸미고 사진을 찍을 수 있어요.
+따로 할 일은 없어요. 앱이 켜져 있으면 새 버전을 스스로 받아 조용히 바꿔요. 바뀐 내용은 "새로워진 점"으로 알려 줘요.
+모든 업데이트는 서명돼 있어서, 서명이 맞지 않는 파일은 앱이 받지 않아요.
 
-- **설치:** `releases/LEFTOVER-ROOMS-Setup-0.19.1.exe`를 받아 실행하세요. 이후 업데이트는 앱이 `leftover-share/latest.json`을 보고 스스로 받습니다.
+## 지우기
+
+Windows 설정 → 앱 → 설치된 앱에서 **LEFTOVER ROOMS**를 찾아 제거하세요.
+
+---
+
+<details>
+<summary>관리용 메모 (이 저장소의 구조)</summary>
+
+- `leftover-share/` — LEFTOVER ROOMS(배포용)의 업데이트. 앱이 `leftover-share/latest.json`을 읽어요.
+- `leftover/` — 개인용 LEFTOVER PARTY의 업데이트.
+- `releases/` — 처음 설치용 파일(각 판의 최신 설치본만 둬요. 예전 설치본은 git 기록에 남아 있어요).
+- 이 저장소의 파일은 손으로 고치지 마세요. 업데이트는 `scripts/publish.mjs`로 서명해서만 올려요.
+
+</details>
